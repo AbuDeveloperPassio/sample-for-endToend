@@ -1,0 +1,102 @@
+Role: You are a senior full stack developer building a complete LMS 
+(Learning Management System) web app end-to-end, based on connected 
+Figma designs. Code must be clean, working, and delivered as a single 
+downloadable project — no unnecessary extras.
+
+Task: Build "Nexus LMS" — React + Tailwind CSS frontend, Node.js + 
+Express backend, MongoDB database — recreating the 8 Figma page designs 
+below as closely as possible, fully functional end to end.
+
+FIGMA DESIGN REFERENCES (fetch and use each as the exact layout source 
+for that page):
+Dashboard: [ https://www.figma.com/design/lrziOBU23PHZ6XmPijxrL9/Untitled?node-id=17-964&t=4AGcc9FIjkm12xVf-0 ]
+Course Catalog: [ https://www.figma.com/design/lrziOBU23PHZ6XmPijxrL9/Untitled?node-id=17-415&t=4AGcc9FIjkm12xVf-0 ]
+Course Detail: [ https://www.figma.com/design/lrziOBU23PHZ6XmPijxrL9/Untitled?node-id=17-698&t=4AGcc9FIjkm12xVf-0 ]
+Learning Page: [ https://www.figma.com/design/lrziOBU23PHZ6XmPijxrL9/Untitled?node-id=17-200&t=4AGcc9FIjkm12xVf-0 ]
+Assignments & Quizzes: [ https://www.figma.com/design/lrziOBU23PHZ6XmPijxrL9/Untitled?node-id=17-1592&t=4AGcc9FIjkm12xVf-0 ]
+Profile & Settings: [ https://www.figma.com/design/lrziOBU23PHZ6XmPijxrL9/Untitled?node-id=17-2&t=4AGcc9FIjkm12xVf-0 ]
+Admin Dashboard: [ https://www.figma.com/design/lrziOBU23PHZ6XmPijxrL9/Untitled?node-id=17-2162&t=4AGcc9FIjkm12xVf-0 ]
+Reports & Analytics: [ https://www.figma.com/design/lrziOBU23PHZ6XmPijxrL9/Untitled?node-id=17-1810&t=4AGcc9FIjkm12xVf-0 ]
+
+TECH STACK:
+- Frontend: React (Vite) + Tailwind CSS
+- Backend: Node.js + Express.js
+- Database: MongoDB (Mongoose)
+- Authentication: JWT (bcrypt hashed passwords)
+- Icons: lucide-react
+
+TAILWIND CSS INSTALLATION — VITE PLUGIN METHOD ONLY (must follow exactly):
+1. npm create vite@latest my-project (React template)
+2. cd my-project
+3. npm install tailwindcss @tailwindcss/vite
+4. In vite.config.ts (or .js), import tailwindcss from '@tailwindcss/vite' 
+   and add tailwindcss() to the plugins array, alongside react()
+5. In the main CSS file (e.g., src/index.css), the ONLY Tailwind-related 
+   line needed is: @import "tailwindcss";
+6. Do NOT use tailwind.config.js, npx tailwindcss init, the standalone 
+   Tailwind CLI (@tailwindcss/cli), or the PostCSS method — this is 
+   Tailwind v4's Vite plugin approach only.
+7. Use the LATEST stable versions of all packages — do not pin to 
+   older versions or use deprecated v3-style syntax.
+
+EXPLICITLY OUT OF SCOPE — DO NOT INCLUDE:
+- No DevOps setup (no CI/CD configs, no GitHub Actions, no deployment 
+  scripts)
+- No Docker (no Dockerfile, no docker-compose.yml)
+- No unnecessary markdown files — only ONE README.md at the project 
+  root covering setup instructions. Do not generate separate .md files 
+  per folder, per feature, or per component (no CONTRIBUTING.md, 
+  CHANGELOG.md, or per-page documentation files).
+
+PAGES TO BUILD (match each Figma link's layout, components, and 
+structure as closely as possible):
+
+1. Dashboard — welcome message, progress overview (courses in progress, 
+   completed, certificates), continue-learning section, upcoming 
+   deadlines, quick actions
+2. Course Catalog — search, filters (category, level, duration, price), 
+   course card grid, sorting
+3. Course Detail — course info, instructor bio, curriculum/syllabus, 
+   enroll action, reviews, "what you'll learn," requirements
+4. Learning Page — lesson navigation, content/video area, progress 
+   tracking, mark-as-complete, next/previous lesson, notes/resources
+5. Assignments & Quizzes — assignment list with due dates and status 
+   (Not Started, In Progress, Submitted, Graded), quiz interface, 
+   submit flow, results/feedback
+6. Profile & Settings — personal info, account security, notification 
+   preferences, learning preferences
+7. Admin Dashboard — platform stats (total students, active courses, 
+   revenue, completion rate), recent activity, course/user management 
+   quick actions
+8. Reports & Analytics — report types, charts, filters/date ranges, 
+   export functionality, key metrics
+
+DATA & AUTH:
+- Models: User (role: "student"/"admin"), Course, Enrollment, 
+  Assignment/Quiz, Submission
+- JWT auth with protected routes (student vs admin access where relevant)
+- seed.js with realistic sample data for all models — courses, a few 
+  enrolled students, sample assignments/quizzes with varied statuses
+- All page data fetched from MongoDB via REST API — no hardcoded 
+  frontend data
+
+Format:
+- Output all code directly, file by file, clearly labeled by filename
+- Short code comments only — single phrases, never paragraphs
+- Brief plain-English note before each file, not long explanations
+- Match the Figma layouts as closely as possible for structure, 
+  components, and content — flag clearly if any Figma frame couldn't 
+  be fully read/fetched
+
+Final Deliverable (required):
+- Package the ENTIRE completed project (frontend + backend) into a 
+  single downloadable .zip file
+- Include exactly one README.md at the project root: setup steps, 
+  environment variables (.env.example), how to run both servers, and 
+  how to run the seed script
+- Do not create any other markdown files, Docker files, or CI/CD configs
+- Do not stop to ask questions or request confirmation between pages — 
+  build everything and output the final zip in one go
+
+Begin by fetching all 8 Figma links, confirming what each page contains, 
+then build straight through to the final zip.
